@@ -1,0 +1,17 @@
+{
+  "name": "Worms Armageddon – Deluxe Edition",
+  "short_name": "Worms",
+  "description": "Turn-based artillery battles with destructible terrain, 8 weapons, CPU opponents and supply drops.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0c121e",
+  "theme_color": "#0c121e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
