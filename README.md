@@ -1,5 +1,7 @@
 # Worms Armageddon – Deluxe Edition (web edition)
 
+### ▶ [Play now: filippietreanu.github.io/worms](https://filippietreanu.github.io/worms/)
+
 A turn-based artillery game with destructible terrain, 8 weapons, CPU opponents, supply drops and a rising river. It runs in any modern browser on phones, tablets and computers, with no install and no build step. It's the web version of `worms_game.py`.
 
 ## Put it on GitHub Pages
